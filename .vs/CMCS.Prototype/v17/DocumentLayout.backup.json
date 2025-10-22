@@ -1,0 +1,446 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\manager\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\manager\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\coordinator\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\coordinator\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\claims\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\claims\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\models\\claimvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\models\\claimvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\models\\claimentryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\models\\claimentryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\controllers\\claimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\controllers\\claimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\controllers\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\controllers\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\controllers\\coordinatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\controllers\\coordinatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\models\\claimstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\models\\claimstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\home\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\home\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\controllers\\approvalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\controllers\\approvalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\services\\encryptedfilestore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\services\\encryptedfilestore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\services\\ifilestore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\services\\ifilestore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\claims\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\claims\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\claims\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\claims\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|c:\\users\\lab_services_student\\desktop\\prog1changes\\cmcs.prototype\\views\\approvals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{004EE822-1CCE-409F-80E3-40C78BF99EE6}|CMCS.Prototype\\CMCS.Prototype.csproj|solutionrelative:cmcs.prototype\\views\\approvals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\ManagerController.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Controllers\\ManagerController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\ManagerController.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Controllers\\ManagerController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:42:47.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Manager\\Index.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\Manager\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Manager\\Index.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\Manager\\Index.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAowFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T14:43:55.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DocumentsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\DocumentsController.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Controllers\\DocumentsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\DocumentsController.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Controllers\\DocumentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:03:51.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Program.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Program.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:35:20.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Claims\\Index.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\Claims\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Claims\\Index.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\Claims\\Index.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T17:02:27.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAzMzMzMwLwEcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T16:11:32.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "CMCS.Prototype\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-20T16:28:39.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAowCQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T17:04:58.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClaimsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\ClaimsController.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Controllers\\ClaimsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\ClaimsController.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Controllers\\ClaimsController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAmwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T16:57:13.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClaimEntryVm.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Models\\ClaimEntryVm.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Models\\ClaimEntryVm.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Models\\ClaimEntryVm.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Models\\ClaimEntryVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:45:14.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\appsettings.json",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\appsettings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\appsettings.json",
+              "RelativeToolTip": "CMCS.Prototype\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T14:36:25.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Coordinator\\Index.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\Coordinator\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Coordinator\\Index.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\Coordinator\\Index.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAiwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T14:42:07.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClaimVm.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Models\\ClaimVm.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Models\\ClaimVm.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Models\\ClaimVm.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Models\\ClaimVm.cs",
+              "ViewState": "AgIAAAMAAADA//////8gwBIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:43:46.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClaimStore.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Models\\ClaimStore.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Models\\ClaimStore.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Models\\ClaimStore.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Models\\ClaimStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:08:13.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CoordinatorController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\CoordinatorController.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Controllers\\CoordinatorController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\CoordinatorController.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Controllers\\CoordinatorController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:40:50.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T15:34:33.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T15:35:47.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:42:19.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Home\\Error.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\Home\\Error.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Home\\Error.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\Home\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T15:40:51.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApprovalsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\ApprovalsController.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Controllers\\ApprovalsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Controllers\\ApprovalsController.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Controllers\\ApprovalsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:04:13.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:39:40.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Claims\\Details.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\Claims\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Claims\\Details.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\Claims\\Details.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T14:40:19.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IFileStore.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Services\\IFileStore.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Services\\IFileStore.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Services\\IFileStore.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Services\\IFileStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:30:57.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EncryptedFileStore.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Services\\EncryptedFileStore.cs",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Services\\EncryptedFileStore.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Services\\EncryptedFileStore.cs",
+              "RelativeToolTip": "CMCS.Prototype\\Services\\EncryptedFileStore.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAswFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:31:36.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Approvals\\Index.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\Approvals\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Approvals\\Index.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\Approvals\\Index.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T17:32:17.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Claims\\Create.cshtml",
+              "RelativeDocumentMoniker": "CMCS.Prototype\\Views\\Claims\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\Prog1Changes\\CMCS.Prototype\\Views\\Claims\\Create.cshtml",
+              "RelativeToolTip": "CMCS.Prototype\\Views\\Claims\\Create.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T17:02:14.877Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
